@@ -35,7 +35,7 @@ JAVAC: `update-alternatives --list javac`
 
 **To define default version:**
 
-export JAVA_HOME="/usr/lib/jvm/jdk-16.0.1"
+`export JAVA_HOME="/usr/lib/jvm/jdk-16.0.1"`
 
 ### Bash alias y exports
 export JAVA_HOME=/usr/lib/jvm/jdk1.8.0_291
