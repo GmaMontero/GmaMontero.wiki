@@ -23,10 +23,10 @@
 - JAVA 16: [https://www.oracle.com/java/technologies/javase-jdk16-downloads.html](https://www.oracle.com/java/technologies/javase-jdk16-downloads.html)
 
 1) `sudo tar -xvzf ~/Downloads/jdk-16.0.1_linux-x64_bin.tar.gz`
-2) sudo update-alternatives --install "/usr/bin/java" "java" "/usr/lib/jvm/jdk-16.0.1/bin/java" 0
-3) sudo update-alternatives --install "/usr/bin/javac" "javac" "/usr/lib/jvm/jdk-16.0.1/bin/javac" 0
-4) sudo update-alternatives --set java /usr/lib/jvm/jdk-16.0.1/bin/java
-5) sudo update-alternatives --set javac /usr/lib/jvm/jdk-16.0.1/bin/javac
+2) `sudo update-alternatives --install "/usr/bin/java" "java" "/usr/lib/jvm/jdk-16.0.1/bin/java" 0`
+3) `sudo update-alternatives --install "/usr/bin/javac" "javac" "/usr/lib/jvm/jdk-16.0.1/bin/javac" 0`
+4) `sudo update-alternatives --set java /usr/lib/jvm/jdk-16.0.1/bin/java`
+5) `sudo update-alternatives --set javac /usr/lib/jvm/jdk-16.0.1/bin/javac`
 
 **To checK versions installed:** 
 
