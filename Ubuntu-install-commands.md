@@ -39,7 +39,11 @@ JAVAC: `update-alternatives --list javac`
 
 ### Bash alias y exports
 export JAVA_HOME=/usr/lib/jvm/jdk1.8.0_291
+
 export ENVIRONMENT=production
+
 alias changeJava='sudo update-alternatives --config java'
+
 alias cloudia='/usr/bin/cloudia'
+
 alias vpn='/usr/local/pulse/PulseClient_x86_64.sh -h newton.despegar.net -u gonzalo.montero -r IT'
