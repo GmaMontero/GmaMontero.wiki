@@ -9,6 +9,14 @@
 - Node 10 LTS: `nvm install v10.24.1`
 - Node 8 LTS: `nvm install v8.17.0`
 
+### Install Python
+
+[Guia de instalacion](https://phoenixnap.com/kb/how-to-install-python-3-ubuntu)
+
+- Set default python2: `sudo apt install python-is-python2`
+- Set default python3: `sudo apt install python-is-python3`
+- Check version: `python --version`
+
 ### Install JAVA
 - JAVA 8: [https://www.oracle.com/java/technologies/javase/javase-jdk8-downloads.html](https://www.oracle.com/java/technologies/javase/javase-jdk8-downloads.html)
 - JAVA 11: [https://www.oracle.com/java/technologies/javase-jdk11-downloads.html](https://www.oracle.com/java/technologies/javase-jdk11-downloads.html)
@@ -28,3 +36,10 @@ JAVAC: `update-alternatives --list javac`
 **To define default version:**
 
 export JAVA_HOME="/usr/lib/jvm/jdk-16.0.1"
+
+### Bash alias y exports
+export JAVA_HOME=/usr/lib/jvm/jdk1.8.0_291
+export ENVIRONMENT=production
+alias changeJava='sudo update-alternatives --config java'
+alias cloudia='/usr/bin/cloudia'
+alias vpn='/usr/local/pulse/PulseClient_x86_64.sh -h newton.despegar.net -u gonzalo.montero -r IT'
