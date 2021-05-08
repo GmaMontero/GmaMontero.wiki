@@ -1,6 +1,10 @@
 ### Basics
 `sudo apt install vim curl terminator sshpass nodejs git vlc maven okular google-chrome-stable chromium-browser && snap install intellij-idea-ultimate --classic && snap install spotify`
 
+### Battery saver
+1. `sudo add-apt-repository ppa:slimbook/slimbook`
+2. `sudo apt update & sudo apt install slimbookbattery`
+
 ### Install NVM ([Repositorio](https://github.com/nvm-sh/nvm))
 `curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.38.0/install.sh | bash && source ~/.bashrc`
 
