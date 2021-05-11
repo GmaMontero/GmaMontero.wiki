@@ -41,6 +41,13 @@ JAVAC: `update-alternatives --list javac`
 
 `export JAVA_HOME="/usr/lib/jvm/jdk-16.0.1"`
 
+### Install SBT ([Documentacion](https://www.scala-sbt.org/1.x/docs/Installing-sbt-on-Linux.html))
+1) `echo "deb https://repo.scala-sbt.org/scalasbt/debian all main" | sudo tee /etc/apt/sources.list.d/sbt.list`
+2) `echo "deb https://repo.scala-sbt.org/scalasbt/debian /" | sudo tee /etc/apt/sources.list.d/sbt_old.list`
+3) `curl -sL "https://keyserver.ubuntu.com/pks/lookup?op=get&search=0x2EE0EA64E40A89B84B2DF73499E82A75642AC823" | sudo apt-key add`
+4) `sudo apt update`
+5) `sudo apt install sbt`
+
 ### Bash alias y exports
 export JAVA_HOME=/usr/lib/jvm/jdk1.8.0_291
 
